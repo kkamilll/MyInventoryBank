@@ -1,0 +1,10 @@
+# Dane użytkownika (stany, historia, kopie zapasowe)
+dane/
+
+# System / edytor
+node_modules/
+.DS_Store
+Thumbs.db
+.vscode/
+*.tmp
+*.log
